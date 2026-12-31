@@ -9,16 +9,15 @@ interface IndexProps {
   onLanguageChange: (lang: Language) => void;
 }
 
-const autumn2026 = {
+const spring2027Announcement = {
   ru: {
-    title: "Осенний набор 2026 в художественную студию в Бромме открыт!",
+    title: "Весенний набор 2027 в художественную студию в Бромме открыт!",
     intro: "Приглашаем детей и подростков на занятия по рисунку, живописи, академическому рисунку, скульптуре и декоративно-прикладному искусству. Учим видеть, творить и уверенно развивать художественные навыки в дружелюбной атмосфере.",
-    scheduleTitle: "Расписание",
-    lastUpdated: "Обновлено: 4 сентября 2026",
+    scheduleTitle: "Предварительное расписание (возможны изменения)",
     groups: [
       { name: "Группы 7–10 лет", times: ["Вторник — 17:00", "Среда — 17:00", "Пятница — 17:00"] },
       { name: "Группа 12–16 лет", times: ["Четверг — 16:00", "Пятница — 15:30"] },
-      { name: "Группа Академический рисунок (подростки, 14–18 лет)", times: ["Вторник и среда — 16:00"] }
+      { name: "Группа Академический рисунок (подростки)", times: ["Вторник — 16:00", "Среда — 16:00"] }
     ],
     duration: "Продолжительность занятия — 1,5 часа",
     pricing: [
@@ -36,21 +35,22 @@ const autumn2026 = {
       "декоративно-прикладное искусство."
     ],
     address: "Адрес: Stopvägen 38, Bromma",
-    start: "Начало занятий: 1 сентября 2026",
-    term: "Осенний термин: до 1 декабря 2026",
-    holidays: "Каникулы: 24 октября — 2 ноября",
+    start: "Начало занятий: 19 января 2027",
+    term: "Весенний термин: до 10 июня 2027",
+    holidays: "Каникулы: 9 и 13 недели (1–7 марта и 29 марта — 4 апреля)",
     contact: "Запись: 073-517-3330",
-    materials: "Базовые материалы (бумага, краски) ученики приносят с собой. Специальные материалы предоставляет студия."
+    materials: "Базовые материалы (бумага, краски) ученики приносят с собой. Специальные материалы предоставляет студия.",
+    rulesLink: "Правила студии",
+    closing: "Подарите ребёнку возможность раскрыть свои способности, научиться новым техникам и получать удовольствие от творчества!"
   },
   en: {
-    title: "Autumn 2026 enrollment for the art studio in Bromma is now open!",
+    title: "Spring 2027 enrollment for the art studio in Bromma is now open!",
     intro: "We invite children and teenagers to classes in drawing, painting, academic drawing, sculpture, and decorative and applied arts. We teach students to see, create, and confidently develop their artistic skills in a friendly atmosphere.",
-    scheduleTitle: "Schedule",
-    lastUpdated: "Last updated: 4 September 2026",
+    scheduleTitle: "Preliminary schedule (subject to change)",
     groups: [
       { name: "Groups 7–10 years", times: ["Tuesday — 17:00", "Wednesday — 17:00", "Friday — 17:00"] },
       { name: "Group 12–16 years", times: ["Thursday — 16:00", "Friday — 15:30"] },
-      { name: "Academic Drawing group (teenagers, 14–18 years)", times: ["Tuesday and Wednesday — 16:00"] }
+      { name: "Academic Drawing group (teenagers)", times: ["Tuesday — 16:00", "Wednesday — 16:00"] }
     ],
     duration: "Class duration — 1.5 hours",
     pricing: [
@@ -68,21 +68,22 @@ const autumn2026 = {
       "decorative and applied arts."
     ],
     address: "Address: Stopvägen 38, Bromma",
-    start: "Classes start: 1 September 2026",
-    term: "Autumn term: until 1 December 2026",
-    holidays: "Holidays: 24 October — 2 November",
+    start: "Classes start: 19 January 2027",
+    term: "Spring term: until 10 June 2027",
+    holidays: "Holidays: weeks 9 and 13 (1–7 March and 29 March — 4 April)",
     contact: "Registration: 073-517-3330",
-    materials: "Students bring basic materials (paper, paints) with them. Special materials are provided by the studio."
+    materials: "Students bring basic materials (paper, paints) with them. Special materials are provided by the studio.",
+    rulesLink: "Studio rules",
+    closing: "Give your child the opportunity to discover their abilities, learn new techniques, and enjoy being creative!"
   },
   sv: {
-    title: "Höstterminen 2026 — anmälan till konststudion i Bromma är nu öppen!",
+    title: "Vårterminen 2027 — anmälan till konststudion i Bromma är nu öppen!",
     intro: "Vi bjuder in barn och tonåringar till kurser i teckning, målning, akademisk teckning, skulptur och dekorativ och tillämpad konst. Vi lär ut att se, skapa och självsäkert utveckla konstnärliga färdigheter i en vänlig atmosfär.",
-    scheduleTitle: "Schema",
-    lastUpdated: "Senast uppdaterad: 4 september 2026",
+    scheduleTitle: "Preliminärt schema (ändringar kan förekomma)",
     groups: [
       { name: "Grupper 7–10 år", times: ["Tisdag — 17:00", "Onsdag — 17:00", "Fredag — 17:00"] },
       { name: "Grupp 12–16 år", times: ["Torsdag — 16:00", "Fredag — 15:30"] },
-      { name: "Akademisk teckning (tonåringar, 14–18 år)", times: ["Tisdag och onsdag — 16:00"] }
+      { name: "Akademisk teckning (tonåringar)", times: ["Tisdag — 16:00", "Onsdag — 16:00"] }
     ],
     duration: "Lektionslängd — 1,5 timmar",
     pricing: [
@@ -100,11 +101,13 @@ const autumn2026 = {
       "dekorativ och tillämpad konst."
     ],
     address: "Adress: Stopvägen 38, Bromma",
-    start: "Kursstart: 1 september 2026",
-    term: "Hösttermin: till 1 december 2026",
-    holidays: "Lov: 24 oktober — 2 november",
+    start: "Kursstart: 19 januari 2027",
+    term: "Vårtermin: till 10 juni 2027",
+    holidays: "Lov: vecka 9 och 13 (1–7 mars och 29 mars — 4 april)",
     contact: "Anmälan: 073-517-3330",
-    materials: "Eleverna tar med sig basmaterial (papper, färg). Specialmaterial tillhandahålls av studion."
+    materials: "Eleverna tar med sig basmaterial (papper, färg). Specialmaterial tillhandahålls av studion.",
+    rulesLink: "Studioregler",
+    closing: "Ge ditt barn möjlighet att upptäcka sina förmågor, lära sig nya tekniker och känna glädje i skapandet!"
   }
 };
 
@@ -188,27 +191,24 @@ const Index = ({ currentLang, onLanguageChange }: IndexProps) => {
           <div className="flex flex-col lg:flex-row gap-8 items-start">
             <div className="w-full lg:w-1/2">
               <img
-                src="/lovable-uploads/autumn-2026-announcement.jpg"
-                alt={autumn2026[currentLang].title}
+                src="/lovable-uploads/spring-2027-announcement.jpg"
+                alt={spring2027Announcement[currentLang].title}
                 className="w-full h-auto rounded-lg"
               />
             </div>
             <div className="w-full lg:w-1/2 space-y-5 text-secondary/90">
               <h2 className="text-2xl md:text-3xl font-bold text-secondary leading-tight">
-                {autumn2026[currentLang].title}
+                {spring2027Announcement[currentLang].title}
               </h2>
               <p className="leading-relaxed">
-                {autumn2026[currentLang].intro}
+                {spring2027Announcement[currentLang].intro}
               </p>
               <div>
-                <h3 className="font-semibold text-secondary mb-1">
-                  {autumn2026[currentLang].scheduleTitle}
+                <h3 className="font-semibold text-secondary mb-3">
+                  {spring2027Announcement[currentLang].scheduleTitle}
                 </h3>
-                <p className="text-xs text-secondary/60 mb-3">
-                  {autumn2026[currentLang].lastUpdated}
-                </p>
                 <div className="space-y-3">
-                  {autumn2026[currentLang].groups.map((group, index) => (
+                  {spring2027Announcement[currentLang].groups.map((group, index) => (
                     <div key={index}>
                       <p className="font-medium text-secondary">{group.name}</p>
                       <ul className="list-disc list-inside text-secondary/80">
@@ -219,10 +219,10 @@ const Index = ({ currentLang, onLanguageChange }: IndexProps) => {
                     </div>
                   ))}
                 </div>
-                <p className="mt-3 font-medium">{autumn2026[currentLang].duration}</p>
+                <p className="mt-3 font-medium">{spring2027Announcement[currentLang].duration}</p>
               </div>
               <div className="space-y-1">
-                {autumn2026[currentLang].pricing.map((line, index) => (
+                {spring2027Announcement[currentLang].pricing.map((line, index) => (
                   <p key={index} className={line.startsWith("•") ? "pl-2" : "font-medium"}>
                     {line}
                   </p>
@@ -230,22 +230,31 @@ const Index = ({ currentLang, onLanguageChange }: IndexProps) => {
               </div>
               <div>
                 <h3 className="font-semibold text-secondary mb-2">
-                  {autumn2026[currentLang].subjectsTitle}
+                  {spring2027Announcement[currentLang].subjectsTitle}
                 </h3>
                 <ul className="list-disc list-inside text-secondary/80">
-                  {autumn2026[currentLang].subjects.map((subject, index) => (
+                  {spring2027Announcement[currentLang].subjects.map((subject, index) => (
                     <li key={index}>{subject}</li>
                   ))}
                 </ul>
               </div>
               <div className="space-y-1 text-secondary/80 pt-2 border-t border-secondary/10">
-                <p>{autumn2026[currentLang].address}</p>
-                <p>{autumn2026[currentLang].start}</p>
-                <p>{autumn2026[currentLang].term}</p>
-                <p>{autumn2026[currentLang].holidays}</p>
-                <p className="font-medium text-secondary">{autumn2026[currentLang].contact}</p>
-                <p className="text-sm italic mt-2">{autumn2026[currentLang].materials}</p>
+                <p>{spring2027Announcement[currentLang].address}</p>
+                <p>{spring2027Announcement[currentLang].start}</p>
+                <p>{spring2027Announcement[currentLang].term}</p>
+                <p>{spring2027Announcement[currentLang].holidays}</p>
+                <p className="font-medium text-secondary">{spring2027Announcement[currentLang].contact}</p>
+                <p className="text-sm italic mt-2">{spring2027Announcement[currentLang].materials}</p>
+                <a
+                  href={`/studio-rules?lang=${currentLang}`}
+                  className="inline-block font-medium text-primary underline"
+                >
+                  {spring2027Announcement[currentLang].rulesLink}
+                </a>
               </div>
+              <p className="font-medium text-secondary leading-relaxed">
+                {spring2027Announcement[currentLang].closing}
+              </p>
             </div>
           </div>
         </div>
