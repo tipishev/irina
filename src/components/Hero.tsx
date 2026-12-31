@@ -1,3 +1,4 @@
+import { ExpandableQrCode } from './ExpandableQrCode';
 import { LanguageSelector } from './LanguageSelector';
 import { Phone } from 'lucide-react';
 
@@ -36,11 +37,14 @@ export const Hero = ({ currentLang, onLanguageChange }: HeroProps) => {
     >
       <div className="absolute inset-0 bg-white/80" />
       <div className="relative z-10 container mx-auto px-4 py-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-center">
-        <img
-          src="/lovable-uploads/logo-Irina-Zay.png"
-          alt="Irina Zay Art Studio Logo"
-          className="h-16 w-16 sm:h-20 sm:w-20 object-contain shrink-0"
-        />
+        <div className="flex items-center gap-3 shrink-0">
+          <img
+            src="/lovable-uploads/logo-Irina-Zay.png"
+            alt="Irina Zay Art Studio Logo"
+            className="h-16 w-16 sm:h-20 sm:w-20 object-contain shrink-0"
+          />
+          <ExpandableQrCode currentLang={currentLang} />
+        </div>
         <div className="flex flex-col items-center sm:items-start gap-0.5">
           <h1 className="text-2xl md:text-3xl font-bold text-secondary leading-tight">
             Irina Zay
